@@ -38006,5 +38006,88 @@
       "multimodal LLM",
       "looped architecture model"
     ]
+  },
+  "github:tirioncode/tirion": {
+    "capability_summary": "A coding agent for desktop and terminal that uses index-based navigation to assist with software development. It is designed for developers looking to improve coding efficiency and reduce LLM costs.",
+    "problem_solved": "Inefficient codebase navigation and high costs associated with AI-assisted coding.",
+    "use_cases": [
+      "codebase navigation",
+      "ai-assisted coding",
+      "terminal-based development"
+    ],
+    "project_type": "cli",
+    "platforms": [
+      "cli",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "cost": "unknown",
+    "human_languages": [],
+    "aliases": [
+      "coding-agent",
+      "ai-developer-tool"
+    ]
+  },
+  "github:goblinmine/homelab-diagram": {
+    "capability_summary": "A browser-based network diagramming tool tailored for homelab environments. It supports VLANs, switch port mapping, and Proxmox integration with AI-assisted generation.",
+    "problem_solved": "Difficulty documenting and visualizing complex homelab network topologies.",
+    "use_cases": [
+      "network documentation",
+      "homelab visualization",
+      "vlan mapping",
+      "proxmox network management"
+    ],
+    "project_type": "app",
+    "platforms": [
+      "web"
+    ],
+    "cost": "free-selfhost",
+    "human_languages": [],
+    "aliases": [
+      "network-diagrammer",
+      "homelab-tool"
+    ]
+  },
+  "github:erkamyaman/rust-anything": {
+    "capability_summary": "A CLI tool that facilitates the incremental migration of codebases to Rust. It verifies the new implementation against the original program's behavior.",
+    "problem_solved": "The complexity and risk of manually porting legacy code to Rust.",
+    "use_cases": [
+      "code migration",
+      "refactoring",
+      "behavioral verification"
+    ],
+    "project_type": "cli",
+    "platforms": [
+      "cli"
+    ],
+    "cost": "unknown",
+    "human_languages": [],
+    "aliases": [
+      "rust-migration-tool",
+      "code-porting-agent"
+    ]
+  },
+  "github:libracoder/kiri": {
+    "capability_summary": "A high-performance, Rust-based container runtime that acts as a drop-in replacement for Docker. It includes native GPU passthrough and Kubernetes CRI support.",
+    "problem_solved": "Need for a high-performance, cross-platform container runtime with native GPU support.",
+    "use_cases": [
+      "container runtime",
+      "docker replacement",
+      "kubernetes integration",
+      "gpu passthrough"
+    ],
+    "project_type": "service",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "cost": "unknown",
+    "human_languages": [],
+    "aliases": [
+      "container-engine",
+      "docker-alternative"
+    ]
   }
 }
