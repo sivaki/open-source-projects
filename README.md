@@ -1,11 +1,16 @@
 # Curated Repos
 
-Auto-generated list of 414 repositories. Source of truth: `data/repos.json`.
+Auto-generated list of 419 repositories. Source of truth: `data/repos.json`.
 
 ⭐ = recommended. Use your browser's find (Ctrl/⌘-F) to search a tag.
 
 | Repo | Category | Tags | Summary | Stars | Added |
 | --- | --- | --- | --- | ---: | --- |
+| [libracoder/kiri](https://github.com/libracoder/kiri) ⭐ | Developer Tools | `containers` `docker` `kubernetes` `rust` `devops` | A high-performance, Rust-based container runtime that serves as a drop-in, Docker-compatible alternative for macOS, Windows, and Linux, featuring native GPU passthrough and built-in Kubernetes CRI support. | 19804 | 2026-12-30 |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) ⭐ | Developer Tools | `rust` `cli` `migration` `automation` `refactoring` | A powerful CLI tool for incrementally porting codebases to Rust by recording original program behavior and verifying the new Rust implementation against it. | 18866 | 2026-12-30 |
+| [goblinmine/homelab-diagram](https://github.com/goblinmine/homelab-diagram) ⭐ | homelab | `homelab` `networking` `diagramming` `blazor` `automation` | A browser-based network diagramming tool specifically designed for homelabs, featuring support for VLANs, switch ports, and Proxmox integration with AI-assisted generation. | 4028 | 2026-12-30 |
+| [tirioncode/tirion](https://github.com/tirioncode/tirion) ⭐ | AI/LLM Tooling | `ai` `cli` `developer-tools` `coding-agent` `llm` | Tirion is a coding agent for desktop and terminal that provides an index-based approach to codebase navigation and AI-assisted development, focusing on efficiency and cost-saving. | 122 | 2026-12-30 |
+| [gepa-ai/gepa](https://github.com/gepa-ai/gepa) ⭐ | AI/LLM Tooling | `llm` `optimization` `prompt-engineering` `agent-framework` `automation` | A powerful framework for automated prompt, code, and configuration optimization using evolutionary search and LLM-based reflection. | 8057 | 2026-12-30 |
 | [opensensenova/sensenova-loop](https://github.com/opensensenova/sensenova-loop) ⭐ | AI/LLM | `llm` `multimodal` `agentic` `inference` `machine-learning` | SenseNova-Loop-9B is a parameter-efficient 9B multimodal LLM that uses a looped architecture to achieve performance comparable to much larger models, specifically optimized for agentic, coding, and data analysis tasks. | 248 | 2026-11-20 |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) ⭐ | AI/LLM Tooling | `ai` `llm` `visualization` `agent-skill` `svg` `webgl` | An agent skill for Claude Code and other LLM interfaces that generates interactive, isometric SVG and WebGL technical illustrations to explain complex concepts. | 27961 | 2026-11-18 |
 | [swamp-club/swamp](https://github.com/swamp-club/swamp) ⭐ | AI/LLM Tooling | `ai` `automation` `cli` `workflow` `devops` | Swamp is a CLI tool for building AI-driven automation workflows using reusable behaviors, versioned data, and secure credential management. | 766 | 2026-11-16 |
